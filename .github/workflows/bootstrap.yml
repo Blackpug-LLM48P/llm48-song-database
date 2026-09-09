@@ -16,7 +16,7 @@ jobs:
       - name: Expand initial database
         run: |
           base64 -d payload.b64 | tar -xz
-          rm -f payload.b64 .github/workflows/bootstrap.yml
+          rm -f payload.b64 .github/workflows/bootstrap.yml .github/workflows/validate.yml
       - name: Commit generated repository
         run: |
           git config user.name "github-actions[bot]"
