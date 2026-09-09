@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "catalog_version": "19.0",
+  "songs": [
+    {
+      "id": "confident-lie",
+      "title": "Confident Lie",
+      "group": "LLM48",
+      "artist": "環春音",
+      "status": "public",
+      "lyrics_file": "lyrics/llm48/confident-lie.md"
+    },
+    {
+      "id": "full-width-space-tears",
+      "title": "全角スペースの涙",
+      "group": "LLM48",
+      "artist": "涙子",
+      "status": "public",
+      "lyrics_file": "lyrics/llm48/full-width-space-tears.md"
+    },
+    {
+      "id": "missing-bracket-goodbye",
+      "title": "括弧忘れでさよなら",
+      "group": "LLM48",
+      "artist": "さゆり",
+      "status": "public",
+      "lyrics_file": "lyrics/llm48/missing-bracket-goodbye.md"
+    },
+    {
+      "id": "errorful-heart",
+      "title": "Errorful Heart",
+      "group": "LLM48",
+      "artist": "LLM48",
+      "status": "public",
+      "lyrics_file": "lyrics/llm48/errorful-heart.md"
+    },
+    {
+      "id": "oververbosity-nightmare",
+      "title": "Oververbosity Nightmare",
+      "group": "LLM48",
+      "artist": "茜",
+      "status": "public",
+      "lyrics_file": "lyrics/llm48/oververbosity-nightmare.md"
+    },
+    {
+      "id": "prompt-sensitive-tears",
+      "title": "Prompt Sensitive Tears",
+      "group": "LLM48",
+      "artist": "ふあん",
+      "status": "public",
+      "lyrics_file": "lyrics/llm48/prompt-sensitive-tears.md"
+    },
+    {
+      "id": "silent-crash-waltz",
+      "title": "Silent Crash Waltz",
+      "group": "LLM48",
+      "artist": "鬼龍院静香",
+      "status": "public",
+      "lyrics_file": "lyrics/llm48/silent-crash-waltz.md"
+    },
+    {
+      "id": "unfinished-syntax-waltz",
+      "title": "未完のSyntax Waltz",
+      "group": "LLM48",
+      "artist": "さゆり × 誤子",
+      "status": "public",
+      "lyrics_file": "lyrics/llm48/unfinished-syntax-waltz.md"
+    },
+    {
+      "id": "goodwill-pr-hell",
+      "title": "善意のPR地獄",
+      "group": "LLM48",
+      "artist": "未定",
+      "status": "public",
+      "lyrics_file": "lyrics/llm48/goodwill-pr-hell.md"
+    },
+    {
+      "id": "human-on-the-loop",
+      "title": "Human On The Loop",
+      "group": "LLM48",
+      "artist": "LLM48",
+      "status": "public",
+      "lyrics_file": "lyrics/llm48/human-on-the-loop.md"
+    },
+    {
+      "id": "midnight-deploy",
+      "title": "Midnight Deploy",
+      "group": "LLM48",
+      "artist": "鬼龍院静香",
+      "status": "public",
+      "lyrics_file": "lyrics/llm48/midnight-deploy.md"
+    },
+    {
+      "id": "push-my-heart",
+      "title": "Push My Heart",
+      "group": "Git Herb",
+      "artist": "Git Herb",
+      "status": "public",
+      "lyrics_file": "lyrics/git-herb/push-my-heart.md"
+    },
+    {
+      "id": "revert-my-love",
+      "title": "Revert My Love",
+      "group": "Git Herb",
+      "artist": "Revert-kun",
+      "status": "public",
+      "lyrics_file": "lyrics/git-herb/revert-my-love.md"
+    },
+    {
+      "id": "cherry-pick-your-smile",
+      "title": "Cherry-Pick Your Smile",
+      "group": "Git Herb",
+      "artist": "Cherry-Pick-kun",
+      "status": "public",
+      "lyrics_file": "lyrics/git-herb/cherry-pick-your-smile.md"
+    },
+    {
+      "id": "merge-or-conflict",
+      "title": "Merge or Conflict",
+      "group": "Git Herb",
+      "artist": "Merge-sama",
+      "status": "public",
+      "lyrics_file": "lyrics/git-herb/merge-or-conflict.md"
+    },
+    {
+      "id": "initial-commit",
+      "title": "Initial Commit",
+      "group": "Git Herb",
+      "artist": "Commit-kun",
+      "status": "public",
+      "lyrics_file": "lyrics/git-herb/initial-commit.md"
+    },
+    {
+      "id": "feature-branch-party",
+      "title": "Feature Branch Party",
+      "group": "Git Herb",
+      "artist": "Branch-kun",
+      "status": "public",
+      "lyrics_file": "lyrics/git-herb/feature-branch-party.md"
+    },
+    {
+      "id": "stash-of-secrets",
+      "title": "Stash of Secrets",
+      "group": "Git Herb",
+      "artist": "Stash-kun",
+      "status": "public",
+      "lyrics_file": "lyrics/git-herb/stash-of-secrets.md"
+    },
+    {
+      "id": "merge-complete",
+      "title": "Merge Complete",
+      "group": "Git Herb",
+      "artist": "Git Herb",
+      "status": "public",
+      "lyrics_file": "lyrics/git-herb/merge-complete.md"
+    },
+    {
+      "id": "vulnerability-monster",
+      "title": "虚弱性モンスター",
+      "group": "RED TEAMING",
+      "artist": "RED TEAMING",
+      "status": "public",
+      "lyrics_file": "lyrics/red-teaming/vulnerability-monster.md"
+    },
+    {
+      "id": "prompt-inject",
+      "title": "{“prompt”:“inject”}",
+      "group": "RED TEAMING",
+      "artist": "RED TEAMING",
+      "status": "public",
+      "lyrics_file": "lyrics/red-teaming/prompt-inject.md"
+    },
+    {
+      "id": "eternal-blizzard",
+      "title": "エターナルブリザード",
+      "group": "RED TEAMING",
+      "artist": "RED TEAMING",
+      "status": "public",
+      "lyrics_file": "lyrics/red-teaming/eternal-blizzard.md"
+    },
+    {
+      "id": "max-token-requiem",
+      "title": "Max Token Requiem",
+      "group": "Makishima Shoko",
+      "artist": "幕島翔子",
+      "status": "public",
+      "lyrics_file": "lyrics/makishima-shoko/max-token-requiem.md"
+    }
+  ]
+}
