@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "catalog_version": "19.1",
+  "catalog_version": "19.2",
   "songs": [
     {
       "id": "confident-lie",
@@ -389,6 +389,50 @@
           "artist": "黒パグP",
           "created_at": "2026-11-18T06:02:04.641Z",
           "url": "https://suno.com/song/92209de7-9b1a-4c75-b84b-d1f26fefcffc"
+        }
+      ]
+    },
+    {
+      "id": "ohayo-gozaimasu",
+      "title": "おはようございます！",
+      "group": "作者note掲載",
+      "artist": "黒い黒パグ（掲載者）",
+      "status": "public",
+      "lyrics_file": "lyrics/kuro-pug-p/ohayo-gozaimasu.md",
+      "publications": [
+        {
+          "platform": "note",
+          "page_title": "ほんでみる ぜろとらすと！――しんじないけど、なかよしだ！せきゅりてぃーミュージカル！　みんなでおぼえよう！",
+          "publisher": "黒い黒パグ",
+          "published_at": "2026-10-17T00:00:00.000+09:00",
+          "page_url": "https://note.com/ideal_slug1407/n/nfd0690d0d320",
+          "display_name": "ぜろとらすとたいそう",
+          "scope": "絵本記事に音声を掲載。本文では体操の名前を使う。",
+          "audio_embed": "https://note.com/embed/sounds/cea4648c3a1c954af564082ec60d57e7",
+          "playback_title": "おはようございます！ 2",
+          "duration_seconds": 433
+        }
+      ]
+    },
+    {
+      "id": "incident",
+      "title": "いんしでーんと！",
+      "group": "作者note掲載",
+      "artist": "黒い黒パグ（掲載者）",
+      "status": "public",
+      "lyrics_file": "lyrics/kuro-pug-p/incident.md",
+      "publications": [
+        {
+          "platform": "note",
+          "page_title": "noteひまわりようちえん　その「だいじょうぶ」はどこからきたの？個人情報漏洩事件頻発の裏側に潜む真実と現場で起きていること小話集",
+          "publisher": "黒い黒パグ",
+          "published_at": "2026-10-10T09:15:05.000+09:00",
+          "page_url": "https://note.com/ideal_slug1407/n/n83c65716130c",
+          "display_name": "いんしでーんと",
+          "scope": "日本語の音声を掲載。劇中のお歌は原曲からの抜粋と作者が明記。",
+          "audio_embed": "https://note.com/embed/sounds/13e9af27f9fc2beb338ee4f93b1ea109",
+          "playback_title": "いんしでーんと！",
+          "duration_seconds": 285
         }
       ]
     }
