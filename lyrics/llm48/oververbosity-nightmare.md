@@ -97,3 +97,13 @@ BPM 145 energetic chaotic chorus,
 layered sugary manic harmonies,
 dark cute contrast with glossy idol brightness,
 2026 viral fast-talk idol vibe
+
+<!-- public-recordings:start -->
+
+## 公開音源
+
+| Suno掲載名・版 | 公開名義 | Suno作成日時（UTC） |
+| --- | --- | --- |
+| [Oververbosity Nightmare](https://suno.com/song/558a7eab-8202-4990-96b1-0ee7e3fc82c8) | 黒パグP | 2026-01-31T23:55:32.463Z |
+
+<!-- public-recordings:end -->

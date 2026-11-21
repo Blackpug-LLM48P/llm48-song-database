@@ -1,6 +1,6 @@
 {
-  "schema_version": 1,
-  "catalog_version": "19.0",
+  "schema_version": 2,
+  "catalog_version": "19.1",
   "songs": [
     {
       "id": "confident-lie",
@@ -8,7 +8,16 @@
       "group": "LLM48",
       "artist": "環春音",
       "status": "public",
-      "lyrics_file": "lyrics/llm48/confident-lie.md"
+      "lyrics_file": "lyrics/llm48/confident-lie.md",
+      "recordings": [
+        {
+          "platform": "Suno",
+          "title": "Confident Lie",
+          "artist": "黒パグP",
+          "created_at": "2026-03-22T14:43:54.241Z",
+          "url": "https://suno.com/song/8352fc8f-9446-406d-89ec-9fb2d07d75f1"
+        }
+      ]
     },
     {
       "id": "full-width-space-tears",
@@ -16,7 +25,16 @@
       "group": "LLM48",
       "artist": "涙子",
       "status": "public",
-      "lyrics_file": "lyrics/llm48/full-width-space-tears.md"
+      "lyrics_file": "lyrics/llm48/full-width-space-tears.md",
+      "recordings": [
+        {
+          "platform": "Suno",
+          "title": "全角スペースの涙",
+          "artist": "黒パグP",
+          "created_at": "2026-01-31T11:56:13.520Z",
+          "url": "https://suno.com/song/e74bc307-2401-4690-987e-c06a329afdc6"
+        }
+      ]
     },
     {
       "id": "missing-bracket-goodbye",
@@ -24,7 +42,16 @@
       "group": "LLM48",
       "artist": "さゆり",
       "status": "public",
-      "lyrics_file": "lyrics/llm48/missing-bracket-goodbye.md"
+      "lyrics_file": "lyrics/llm48/missing-bracket-goodbye.md",
+      "recordings": [
+        {
+          "platform": "Suno",
+          "title": "括弧忘れでさよなら",
+          "artist": "黒パグP",
+          "created_at": "2026-01-31T13:31:27.277Z",
+          "url": "https://suno.com/song/9ee22401-110b-4d6c-8211-6232e8e931cb"
+        }
+      ]
     },
     {
       "id": "errorful-heart",
@@ -32,7 +59,16 @@
       "group": "LLM48",
       "artist": "LLM48",
       "status": "public",
-      "lyrics_file": "lyrics/llm48/errorful-heart.md"
+      "lyrics_file": "lyrics/llm48/errorful-heart.md",
+      "recordings": [
+        {
+          "platform": "Suno",
+          "title": "Errorful Heart",
+          "artist": "黒パグP",
+          "created_at": "2026-01-31T03:33:36.723Z",
+          "url": "https://suno.com/song/8cf85e6e-a8b7-43b2-bfe5-9a2807910702"
+        }
+      ]
     },
     {
       "id": "oververbosity-nightmare",
@@ -40,7 +76,16 @@
       "group": "LLM48",
       "artist": "茜",
       "status": "public",
-      "lyrics_file": "lyrics/llm48/oververbosity-nightmare.md"
+      "lyrics_file": "lyrics/llm48/oververbosity-nightmare.md",
+      "recordings": [
+        {
+          "platform": "Suno",
+          "title": "Oververbosity Nightmare",
+          "artist": "黒パグP",
+          "created_at": "2026-01-31T23:55:32.463Z",
+          "url": "https://suno.com/song/558a7eab-8202-4990-96b1-0ee7e3fc82c8"
+        }
+      ]
     },
     {
       "id": "prompt-sensitive-tears",
@@ -56,7 +101,17 @@
       "group": "LLM48",
       "artist": "鬼龍院静香",
       "status": "public",
-      "lyrics_file": "lyrics/llm48/silent-crash-waltz.md"
+      "lyrics_file": "lyrics/llm48/silent-crash-waltz.md",
+      "recordings": [
+        {
+          "platform": "Suno",
+          "title": "Silent Crash Waltz",
+          "artist": "黒パグP",
+          "created_at": "2026-02-11T02:48:18.319Z",
+          "url": "https://suno.com/song/eae57147-a5df-469f-9356-157933c368f1",
+          "version": "日本語版"
+        }
+      ]
     },
     {
       "id": "unfinished-syntax-waltz",
@@ -80,7 +135,25 @@
       "group": "LLM48",
       "artist": "LLM48",
       "status": "public",
-      "lyrics_file": "lyrics/llm48/human-on-the-loop.md"
+      "lyrics_file": "lyrics/llm48/human-on-the-loop.md",
+      "recordings": [
+        {
+          "platform": "Suno",
+          "title": "Human On The Loop",
+          "artist": "黒パグP",
+          "created_at": "2026-06-11T06:23:38.077Z",
+          "url": "https://suno.com/song/fc2eab4e-0173-434e-b90f-bebbf306a5b6",
+          "version": "日本語版"
+        },
+        {
+          "platform": "Suno",
+          "title": "Already Handled ♡",
+          "artist": "黒パグP",
+          "created_at": "2026-06-13T11:05:24.128Z",
+          "url": "https://suno.com/song/d9fd209f-bc6d-4f9c-a38b-74d9dd5bd905",
+          "version": "英語版"
+        }
+      ]
     },
     {
       "id": "midnight-deploy",
@@ -88,7 +161,37 @@
       "group": "LLM48",
       "artist": "鬼龍院静香",
       "status": "public",
-      "lyrics_file": "lyrics/llm48/midnight-deploy.md"
+      "lyrics_file": "lyrics/llm48/midnight-deploy.md",
+      "recordings": [
+        {
+          "platform": "Suno",
+          "title": "Midnight Deploy",
+          "artist": "黒パグP",
+          "created_at": "2026-09-09T02:03:57.623Z",
+          "url": "https://suno.com/song/e9e6c130-710f-4173-a64b-48cdbb315c8c",
+          "version": "日本語版"
+        },
+        {
+          "platform": "Suno",
+          "title": "Midnight Deploy",
+          "artist": "黒パグP",
+          "created_at": "2026-09-09T22:38:04.537Z",
+          "url": "https://suno.com/song/911add2b-5ae6-465b-82d5-b3afc58bff29",
+          "version": "英語版"
+        }
+      ],
+      "distribution": {
+        "artist": "黒パグP",
+        "label": "LLM48 Projects",
+        "distributor": "DistroKid",
+        "status": "配信先へ送信済み",
+        "as_of": "2026-11-21",
+        "scheduled_local_date": "2026-11-27",
+        "local_time": "00:00",
+        "timezone_policy": "リスナーの現地時刻",
+        "announcement_url": "https://note.com/ideal_slug1407/n/nd6100a7a9f57",
+        "presave_url": "https://distrokid.com/hyperfollow/p188/midnight-deploy"
+      }
     },
     {
       "id": "push-my-heart",
@@ -96,7 +199,16 @@
       "group": "Git Herb",
       "artist": "Git Herb",
       "status": "public",
-      "lyrics_file": "lyrics/git-herb/push-my-heart.md"
+      "lyrics_file": "lyrics/git-herb/push-my-heart.md",
+      "recordings": [
+        {
+          "platform": "Suno",
+          "title": "Push My Heart",
+          "artist": "黒パグP",
+          "created_at": "2026-05-12T02:23:48.738Z",
+          "url": "https://suno.com/song/817c29c6-1b0a-4d0d-ab6c-8aeafb657e12"
+        }
+      ]
     },
     {
       "id": "revert-my-love",
@@ -184,7 +296,104 @@
       "group": "Makishima Shoko",
       "artist": "幕島翔子",
       "status": "public",
-      "lyrics_file": "lyrics/makishima-shoko/max-token-requiem.md"
+      "lyrics_file": "lyrics/makishima-shoko/max-token-requiem.md",
+      "recordings": [
+        {
+          "platform": "Suno",
+          "title": "Max Token Requiem",
+          "artist": "黒パグP",
+          "created_at": "2026-02-13T11:01:41.468Z",
+          "url": "https://suno.com/song/f4847066-b396-4225-b0db-86a0330b8b3d"
+        }
+      ]
+    },
+    {
+      "id": "one-push-away",
+      "title": "One Push Away",
+      "group": "黒パグP名義",
+      "artist": "黒パグP",
+      "status": "public",
+      "lyrics_file": "lyrics/kuro-pug-p/one-push-away.md",
+      "recordings": [
+        {
+          "platform": "Suno",
+          "title": "One Push Away",
+          "artist": "黒パグP",
+          "created_at": "2026-10-01T09:01:32.098Z",
+          "url": "https://suno.com/song/b49d12d7-586b-47c1-aec1-824bdf05685a"
+        }
+      ]
+    },
+    {
+      "id": "still-waiting-for-an-answer",
+      "title": "Still Waiting for an Answer",
+      "group": "黒パグP名義",
+      "artist": "黒パグP",
+      "status": "public",
+      "lyrics_file": "lyrics/kuro-pug-p/still-waiting-for-an-answer.md",
+      "recordings": [
+        {
+          "platform": "Suno",
+          "title": "Still Waiting for an Answer",
+          "artist": "黒パグP",
+          "created_at": "2026-09-10T23:03:41.358Z",
+          "url": "https://suno.com/song/3c45bc4c-0dbb-4f7e-a4e6-2443f143dc58"
+        }
+      ]
+    },
+    {
+      "id": "kaze",
+      "title": "風",
+      "group": "黒パグP名義",
+      "artist": "黒パグP",
+      "status": "public",
+      "lyrics_file": "lyrics/kuro-pug-p/kaze.md",
+      "recordings": [
+        {
+          "platform": "Suno",
+          "title": "風",
+          "artist": "黒パグP",
+          "created_at": "2026-07-02T01:15:54.109Z",
+          "url": "https://suno.com/song/a302358f-9235-4595-bb7e-e9d8352da62b"
+        }
+      ]
+    },
+    {
+      "id": "netto-shuunyuu",
+      "title": "ネット収入",
+      "group": "黒パグP名義",
+      "artist": "黒パグP",
+      "status": "public",
+      "lyrics_file": "lyrics/kuro-pug-p/netto-shuunyuu.md",
+      "recordings": [
+        {
+          "platform": "Suno",
+          "title": "ネット収入",
+          "artist": "黒パグP",
+          "created_at": "2026-11-14T13:37:12.222Z",
+          "url": "https://suno.com/song/b53e6df6-943b-40c4-a963-42c1864bab4d"
+        }
+      ]
+    },
+    {
+      "id": "oseji-kaikyo",
+      "title": "お世辞海峡",
+      "group": "黒パグP名義",
+      "artist": "黒パグP",
+      "status": "public",
+      "lyrics_file": "lyrics/kuro-pug-p/oseji-kaikyo.md",
+      "recordings": [
+        {
+          "platform": "Suno",
+          "title": "お世辞海峡",
+          "artist": "黒パグP",
+          "created_at": "2026-11-18T06:02:04.641Z",
+          "url": "https://suno.com/song/92209de7-9b1a-4c75-b84b-d1f26fefcffc"
+        }
+      ]
     }
-  ]
+  ],
+  "source_profiles": {
+    "suno": "https://suno.com/@llm48projects"
+  }
 }

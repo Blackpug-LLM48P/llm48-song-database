@@ -89,3 +89,13 @@ spacious emptiness reverb dissolving textures,
 eternal fade to pure silence outro,
 dark cute toxic fragility,
 2026 viral minimal ambient idol vibe
+
+<!-- public-recordings:start -->
+
+## 公開音源
+
+| Suno掲載名・版 | 公開名義 | Suno作成日時（UTC） |
+| --- | --- | --- |
+| [Silent Crash Waltz](https://suno.com/song/eae57147-a5df-469f-9356-157933c368f1)（日本語版） | 黒パグP | 2026-02-11T02:48:18.319Z |
+
+<!-- public-recordings:end -->

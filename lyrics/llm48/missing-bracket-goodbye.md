@@ -105,3 +105,13 @@ layered sugary yet unhinged harmonies,
 playful dark contrast,
 2026 viral idol energy,
 glitch effects on brackets and syntax error moments
+
+<!-- public-recordings:start -->
+
+## 公開音源
+
+| Suno掲載名・版 | 公開名義 | Suno作成日時（UTC） |
+| --- | --- | --- |
+| [括弧忘れでさよなら](https://suno.com/song/9ee22401-110b-4d6c-8211-6232e8e931cb) | 黒パグP | 2026-01-31T13:31:27.277Z |
+
+<!-- public-recordings:end -->

@@ -154,3 +154,13 @@ Female vocal: elegant, playful, compassionate, slightly teasing confidence.
 Production: cinematic orchestra + modern electronic + subtle digital artifacts.
 
 Completely original composition. No references to real artists.
+
+<!-- public-recordings:start -->
+
+## 公開音源
+
+| Suno掲載名・版 | 公開名義 | Suno作成日時（UTC） |
+| --- | --- | --- |
+| [Max Token Requiem](https://suno.com/song/f4847066-b396-4225-b0db-86a0330b8b3d) | 黒パグP | 2026-02-13T11:01:41.468Z |
+
+<!-- public-recordings:end -->

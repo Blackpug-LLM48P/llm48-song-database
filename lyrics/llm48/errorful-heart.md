@@ -99,3 +99,13 @@ crash & reboot sound effects,
 dark emotional contrast with glossy idol brightness,
 multi-center vocals,
 2026 viral glitch idol vibe
+
+<!-- public-recordings:start -->
+
+## 公開音源
+
+| Suno掲載名・版 | 公開名義 | Suno作成日時（UTC） |
+| --- | --- | --- |
+| [Errorful Heart](https://suno.com/song/8cf85e6e-a8b7-43b2-bfe5-9a2807910702) | 黒パグP | 2026-01-31T03:33:36.723Z |
+
+<!-- public-recordings:end -->

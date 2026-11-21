@@ -135,3 +135,18 @@ Late-night Japanese alternative R&B / neo-soul, 78 BPM, F# minor. Solo female lo
 金曜17時、「一行だけだから」と本番へ送られた変更。異常はすぐには現れず、土曜深夜2時17分、彼女の端末だけが静かに震えた。戻したコードでは、失った週末までは戻らない。LLM48 #2・鬼龍院静香（SILENT_FAILURE）が歌う、夜間障害対応と誰にも記録されない孤独のR&B。――問題は起きていない。まだ観測されていないだけ。
 
 ---
+
+<!-- public-recordings:start -->
+
+## 公開音源
+
+| Suno掲載名・版 | 公開名義 | Suno作成日時（UTC） |
+| --- | --- | --- |
+| [Midnight Deploy](https://suno.com/song/e9e6c130-710f-4173-a64b-48cdbb315c8c)（日本語版） | 黒パグP | 2026-09-09T02:03:57.623Z |
+| [Midnight Deploy](https://suno.com/song/911add2b-5ae6-465b-82d5-b3afc58bff29)（英語版） | 黒パグP | 2026-09-09T22:38:04.537Z |
+
+## ストア配信
+
+黒パグP／LLM48 Projects。DistroKid経由で、2026-11-27 00:00（リスナーの現地時刻）配信予定。2026-11-21時点で配信先へ送信済み。[作者の告知](https://note.com/ideal_slug1407/n/nd6100a7a9f57) ／ [HyperFollow](https://distrokid.com/hyperfollow/p188/midnight-deploy)
+
+<!-- public-recordings:end -->

@@ -57,6 +57,9 @@ def locate(text: str, title: str) -> int:
 def main() -> None:
     if len(sys.argv) != 2:
         raise SystemExit("usage: import_legacy.py LEGACY_CATALOG.md")
+    db_path = ROOT / "database" / "songs.json"
+    if db_path.exists() and json.loads(db_path.read_text(encoding="utf-8")).get("schema_version", 1) > 1:
+        raise SystemExit("legacy import is for v19 bootstrap; keep the existing recording catalog")
     source = Path(sys.argv[1])
     text = unicodedata.normalize("NFC", source.read_text(encoding="utf-8"))
     starts = [(locate(text, title), song_id, title, group, artist)

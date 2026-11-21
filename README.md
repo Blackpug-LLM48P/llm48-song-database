@@ -12,24 +12,29 @@ LLM48 Projectの公開楽曲、歌詞、アルバム情報、Suno向けプロン
 - `scripts/build_catalog.py` — 一覧生成と整合性検査
 - `assets/jackets/` — ジャケット画像配置用
 
-## Current catalog
+## 公開曲台帳 v19.1
 
-| Group | Songs |
-|---|---:|
+2026年11月21日確認。公開台帳は28作品で、[黒パグPのSunoプロフィール](https://suno.com/@llm48projects)と個別ページで確認した本人の公開音源は15作品・17録音。同じ作品の日本語版と英語版は一つの作品にまとめる。台帳に掲載された他の曲も過去の公開登録を保持している。[作品別の音源一覧](exports/PUBLIC_SONGS.md)
+
+| 公開台帳の分類 | 作品数 |
+| --- | ---: |
 | LLM48 | 11 |
 | Git Herb | 8 |
 | RED TEAMING | 3 |
 | Makishima Shoko | 1 |
-| **Total** | **23** |
+| 黒パグP名義 | 5 |
+| **合計** | **28** |
 
-## Update workflow
+黒パグP名義の5作品は「One Push Away」「Still Waiting for an Answer」「風」「ネット収入」「お世辞海峡」。この分類にはSuno上の公開名義を使う。作品内歌手の描写がある曲では、曲別ページにその根拠を記す。「Already Handled ♡」は「Human On The Loop」の英語録音。「Midnight Deploy」には日本語・英語の本人公開録音がある。
 
-1. `lyrics/`へ新曲のMarkdownを追加
-2. `database/songs.json`へメタデータを追加
-3. `python3 scripts/build_catalog.py --check`を実行
-4. 生成差分を確認してcommit
+## 登録と生成
 
-公開リポジトリには公開済み楽曲のみ収録します。封印曲、未公開設定、内部制作メモは管理対象外です。
+1. 作品の追加時は、公開できる曲別Markdownを `lyrics/` に作る。公開音源の参照だけを登録する場合は、曲紹介と出典で開始できる。
+2. `database/songs.json` に作品の識別子、曲名、分類、名義、公開状態、曲別ファイルのパスを記録する。既存作品の別録音はその作品の `recordings` に追記する。
+3. 個別録音にはSuno掲載名・本人の公開名義・曲URL・タイムゾーン付きの `created_at` を入れる。Suno作成日時、配信サービスへの提出、ストアでの提供開始は別の記録。ストア配信の決定が確認できた曲は `distribution` に発表時点・状態・根拠を記録する。
+4. `python3 scripts/build_catalog.py` で曲別ページの公開音源欄と一覧を生成する。`python3 scripts/build_catalog.py --check` で重複・参照先・生成結果を確認し、差分をレビューする。
+
+旧 `scripts/import_legacy.py` はv19初期取り込み用。通常の追加と更新には上記の手順を使う。公開台帳の収録範囲は公開済みの資料と作者が公開した音源。封印曲、内部制作原稿、第三者のリミックスは取り込まない。
 
 ## Rights
 

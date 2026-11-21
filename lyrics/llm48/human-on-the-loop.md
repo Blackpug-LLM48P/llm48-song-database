@@ -210,3 +210,14 @@ melancholy synth-pop to anthemic electro J-pop idol, bittersweet female lead voc
    ∙	“APPROVER HUMAN ID:0001” → SDS危険区分IIIの象徴
    ∙	“LAST HUMAN COMMIT: 5 days ago” → 情緒崩壊の主要因
    ∙	“System Thank you.” → 副作用：涙腺破壊
+
+<!-- public-recordings:start -->
+
+## 公開音源
+
+| Suno掲載名・版 | 公開名義 | Suno作成日時（UTC） |
+| --- | --- | --- |
+| [Human On The Loop](https://suno.com/song/fc2eab4e-0173-434e-b90f-bebbf306a5b6)（日本語版） | 黒パグP | 2026-06-11T06:23:38.077Z |
+| [Already Handled ♡](https://suno.com/song/d9fd209f-bc6d-4f9c-a38b-74d9dd5bd905)（英語版） | 黒パグP | 2026-06-13T11:05:24.128Z |
+
+<!-- public-recordings:end -->

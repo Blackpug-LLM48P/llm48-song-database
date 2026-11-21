@@ -105,3 +105,13 @@ smooth vocal transitions between members,
 glossy modern idol production,
 2026 viral boy band energy,
 programming romantic metaphors
+
+<!-- public-recordings:start -->
+
+## 公開音源
+
+| Suno掲載名・版 | 公開名義 | Suno作成日時（UTC） |
+| --- | --- | --- |
+| [Push My Heart](https://suno.com/song/817c29c6-1b0a-4d0d-ab6c-8aeafb657e12) | 黒パグP | 2026-05-12T02:23:48.738Z |
+
+<!-- public-recordings:end -->

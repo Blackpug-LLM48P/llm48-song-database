@@ -100,3 +100,13 @@ call-and-response chants, exaggerated cuteness masking danger,
 キャッチフレーズ
 
 確信度100%で、愛してる♡
+
+<!-- public-recordings:start -->
+
+## 公開音源
+
+| Suno掲載名・版 | 公開名義 | Suno作成日時（UTC） |
+| --- | --- | --- |
+| [Confident Lie](https://suno.com/song/8352fc8f-9446-406d-89ec-9fb2d07d75f1) | 黒パグP | 2026-03-22T14:43:54.241Z |
+
+<!-- public-recordings:end -->

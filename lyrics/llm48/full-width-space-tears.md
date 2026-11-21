@@ -93,3 +93,13 @@ BPM 168,
 nostalgic yet modern 2020s idol sound,
 layered backing vocals, slight emo edge,
 anthemic big chorus
+
+<!-- public-recordings:start -->
+
+## 公開音源
+
+| Suno掲載名・版 | 公開名義 | Suno作成日時（UTC） |
+| --- | --- | --- |
+| [全角スペースの涙](https://suno.com/song/e74bc307-2401-4690-987e-c06a329afdc6) | 黒パグP | 2026-01-31T11:56:13.520Z |
+
+<!-- public-recordings:end -->
