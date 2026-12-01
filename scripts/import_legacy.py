@@ -7,6 +7,7 @@ never copied, even when it exists in the source document.
 
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import sys
@@ -14,6 +15,8 @@ import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+# Hash of the 23 published v19 song bodies in release 500652aa9db2a22e12970ddabfba4fa70bf70131.
+V19_PUBLIC_DIGEST = "43855d543b5c8050129725f2b238148fe3b8eeb82059e51867a660576b6f83af"
 
 SONGS = [
     ("confident-lie", "Confident Lie", "LLM48", "環春音"),
@@ -69,7 +72,7 @@ def main() -> None:
     sealed = text.find("🔒 禁断のリポジトリ")
     git_header = text.find("🎸 Git ハーブ 楽曲データベース")
     red_header = text.find("🛡️ RED TEAMING 楽曲データベース")
-    records = []
+    public_bodies = {}
     for index, (start, song_id, title, group, artist) in enumerate(starts):
         following = [pos for pos, *_ in starts[index + 1:] if pos > start]
         stop = following[0] if following else len(text)
@@ -80,7 +83,17 @@ def main() -> None:
         if group == "RED TEAMING" and sealed > start:
             stop = min(stop, sealed)
 
-        body = text[start:stop].strip()
+        public_bodies[song_id] = text[start:stop].strip()
+
+    # A recognized title establishes a start, but doesn't establish which intervening
+    # material is public. Validate the complete bootstrap before writing any file.
+    encoded = json.dumps(public_bodies, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    if hashlib.sha256(encoded.encode("utf-8")).hexdigest() != V19_PUBLIC_DIGEST:
+        raise SystemExit("Source differs from the published v19 songs; no files written")
+
+    records = []
+    for _, song_id, title, group, artist in starts:
+        body = public_bodies[song_id]
         target = ROOT / "lyrics" / group.lower().replace(" ", "-") / f"{song_id}.md"
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(f"# {title}\n\n{body}\n", encoding="utf-8")
