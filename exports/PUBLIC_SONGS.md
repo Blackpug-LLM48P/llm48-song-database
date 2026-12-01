@@ -29,7 +29,7 @@ Suno作成日時は音源データの created_at（UTC）。公開日・配信�
 - [Midnight Deploy](../lyrics/llm48/midnight-deploy.md) — 鬼龍院静香
   - Suno [Midnight Deploy](https://suno.com/song/e9e6c130-710f-4173-a64b-48cdbb315c8c)（日本語版） ／ 黒パグP ／ 2026-09-09T02:03:57.623Z
   - Suno [Midnight Deploy](https://suno.com/song/911add2b-5ae6-465b-82d5-b3afc58bff29)（英語版） ／ 黒パグP ／ 2026-09-09T22:38:04.537Z
-  - 黒パグP／LLM48 Projects。DistroKid経由で、2026-11-27 00:00（リスナーの現地時刻）配信予定。2026-11-21時点で配信先へ送信済み。[作者の告知](https://note.com/ideal_slug1407/n/nd6100a7a9f57) ／ [HyperFollow](https://distrokid.com/hyperfollow/p188/midnight-deploy)
+  - [Amazon Music（US）](https://music.amazon.com/albums/B0HS7C8R77) の掲載を2026-12-02に確認。配信日 2026-11-27、名義 黒パグP、4:29、℗© LLM48 Projects。 2026-11-21の作者告知では、黒パグP／LLM48 Projects、DistroKid経由で配信先へ送信済み。当時の予定は2026-11-27 00:00（リスナーの現地時刻）。[作者の告知](https://note.com/ideal_slug1407/n/nd6100a7a9f57) ／ [HyperFollow](https://distrokid.com/hyperfollow/p188/midnight-deploy)
 
 ## Git Herb
 

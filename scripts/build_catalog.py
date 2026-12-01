@@ -100,12 +100,20 @@ def readme_text(db, original):
 
 
 def distribution_line(release):
-    return (
-        f"{release['artist']}／{release['label']}。{release['distributor']}経由で、"
-        f"{release['scheduled_local_date']} {release['local_time']}（{release['timezone_policy']}）配信予定。"
-        f"{release['as_of']}時点で{release['status']}。"
+    announcement = (
+        f"{release['as_of']}の作者告知では、{release['artist']}／{release['label']}、"
+        f"{release['distributor']}経由で{release['status']}。"
+        f"当時の予定は{release['scheduled_local_date']} {release['local_time']}（{release['timezone_policy']}）。"
         f"[作者の告知]({release['announcement_url']}) ／ [HyperFollow]({release['presave_url']})"
     )
+    listings = []
+    for item in release.get("store_listings", []):
+        minutes, seconds = divmod(item["duration_seconds"], 60)
+        listings.append(
+            f"[{item['platform']}（{item['market']}）]({item['url']}) の掲載を{item['observed_on']}に確認。"
+            f"配信日 {item['release_date']}、名義 {item['artist']}、{minutes}:{seconds:02d}、{item['rights']}。"
+        )
+    return " ".join([*listings, announcement])
 
 
 def song_page(song, original):

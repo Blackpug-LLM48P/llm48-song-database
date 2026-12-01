@@ -14,7 +14,7 @@ LLM48 Projectの公開楽曲、歌詞、アルバム情報、Suno向けプロン
 
 <!-- catalog-summary:start -->
 
-## 公開曲台帳 v19.2
+## 公開曲台帳 v19.3
 
 台帳には30作品を収録。[本人Sunoプロフィール](https://suno.com/@llm48projects)で確認した公開音源は15作品・17録音。この台帳で音声を確認した作者のnote記事は2本。記事の掲載日時とSunoの作成日時を別々に記録する。[作品別一覧](exports/PUBLIC_SONGS.md)
 

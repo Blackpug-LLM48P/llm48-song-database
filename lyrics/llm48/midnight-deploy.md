@@ -147,6 +147,6 @@ Late-night Japanese alternative R&B / neo-soul, 78 BPM, F# minor. Solo female lo
 
 ## ストア配信
 
-黒パグP／LLM48 Projects。DistroKid経由で、2026-11-27 00:00（リスナーの現地時刻）配信予定。2026-11-21時点で配信先へ送信済み。[作者の告知](https://note.com/ideal_slug1407/n/nd6100a7a9f57) ／ [HyperFollow](https://distrokid.com/hyperfollow/p188/midnight-deploy)
+[Amazon Music（US）](https://music.amazon.com/albums/B0HS7C8R77) の掲載を2026-12-02に確認。配信日 2026-11-27、名義 黒パグP、4:29、℗© LLM48 Projects。 2026-11-21の作者告知では、黒パグP／LLM48 Projects、DistroKid経由で配信先へ送信済み。当時の予定は2026-11-27 00:00（リスナーの現地時刻）。[作者の告知](https://note.com/ideal_slug1407/n/nd6100a7a9f57) ／ [HyperFollow](https://distrokid.com/hyperfollow/p188/midnight-deploy)
 
 <!-- public-recordings:end -->

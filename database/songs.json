@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "catalog_version": "19.2",
+  "catalog_version": "19.3",
   "songs": [
     {
       "id": "confident-lie",
@@ -190,7 +190,19 @@
         "local_time": "00:00",
         "timezone_policy": "リスナーの現地時刻",
         "announcement_url": "https://note.com/ideal_slug1407/n/nd6100a7a9f57",
-        "presave_url": "https://distrokid.com/hyperfollow/p188/midnight-deploy"
+        "presave_url": "https://distrokid.com/hyperfollow/p188/midnight-deploy",
+        "store_listings": [
+          {
+            "platform": "Amazon Music",
+            "market": "US",
+            "url": "https://music.amazon.com/albums/B0HS7C8R77",
+            "observed_on": "2026-12-02",
+            "release_date": "2026-11-27",
+            "artist": "黒パグP",
+            "duration_seconds": 269,
+            "rights": "℗© LLM48 Projects"
+          }
+        ]
       }
     },
     {
