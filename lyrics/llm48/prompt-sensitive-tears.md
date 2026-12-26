@@ -2,7 +2,7 @@
 
 1. Prompt Sensitive Tears
    基本情報
-   ∙	アーティスト: 双葉ふあん (Prompt Sensitivityちゃん #4)
+   ∙	アーティスト: 双葉ふあん (Prompt Sensitivityちゃん #6)
    ∙	分類: ソロ
    ∙	アルバム: Errorful Idol
    ∙	トラック番号: 6
